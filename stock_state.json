@@ -2100,6 +2100,13 @@
       "event": "workflow_dispatch",
       "slot": null,
       "mode": "instagram-retry"
+    },
+    {
+      "at": "2026-11-28T21:40:06.807590+00:00",
+      "run_id": "46192724019",
+      "event": "schedule",
+      "slot": null,
+      "mode": "scheduled"
     }
   ],
   "skipped_external": [
