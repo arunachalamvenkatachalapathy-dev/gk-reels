@@ -1053,7 +1053,11 @@
       "youtube_id": "9mgUmSEMUVw",
       "destinations": {
         "youtube": "9mgUmSEMUVw",
-        "facebook": "5767777130114158"
+        "facebook": "5767777130114158",
+        "instagram": {
+          "id": "18185205460434631",
+          "url": "https://www.instagram.com/reel/DgVAA5lgBUB/"
+        }
       },
       "published_at": "2026-11-29T14:03:15.294404+00:00"
     }
