@@ -1073,7 +1073,11 @@
       "youtube_id": "8RMixjil05I",
       "destinations": {
         "youtube": "8RMixjil05I",
-        "facebook": "1628959452603425"
+        "facebook": "1628959452603425",
+        "instagram": {
+          "id": "17971231362233232",
+          "url": "https://www.instagram.com/reel/DgWSn2lBFBQ/"
+        }
       },
       "published_at": "2026-11-30T02:05:03.305456+00:00"
     }
