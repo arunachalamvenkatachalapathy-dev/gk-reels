@@ -1133,7 +1133,11 @@
       "youtube_id": "SnwoxtkSwWE",
       "destinations": {
         "youtube": "SnwoxtkSwWE",
-        "facebook": "1187559257171416"
+        "facebook": "1187559257171416",
+        "instagram": {
+          "id": "17979915312154646",
+          "url": "https://www.instagram.com/reel/DgaJpyJtFve/"
+        }
       },
       "published_at": "2026-12-01T14:03:37.616225+00:00"
     }
