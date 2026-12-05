@@ -1293,7 +1293,11 @@
       "youtube_id": "fhLN-mKDpHI",
       "destinations": {
         "youtube": "fhLN-mKDpHI",
-        "facebook": "1839609373929873"
+        "facebook": "1839609373929873",
+        "instagram": {
+          "id": "18118587290627315",
+          "url": "https://www.instagram.com/reel/Dgkc772vTfa/"
+        }
       },
       "published_at": "2026-12-05T14:04:31.700248+00:00"
     }
