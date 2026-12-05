@@ -2606,6 +2606,13 @@
         "drift_seconds": 198
       },
       "mode": "scheduled"
+    },
+    {
+      "at": "2026-12-05T10:29:37.021905+00:00",
+      "run_id": "47509615684",
+      "event": "schedule",
+      "slot": null,
+      "mode": "scheduled"
     }
   ],
   "skipped_external": [
