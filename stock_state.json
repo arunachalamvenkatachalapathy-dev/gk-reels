@@ -1273,7 +1273,11 @@
       "youtube_id": "l814-1l_LmI",
       "destinations": {
         "youtube": "l814-1l_LmI",
-        "facebook": "1474086271583434"
+        "facebook": "1474086271583434",
+        "instagram": {
+          "id": "18118276163158943",
+          "url": "https://www.instagram.com/reel/DgjKcpFhqDw/"
+        }
       },
       "published_at": "2026-12-05T02:03:41.381086+00:00"
     }
