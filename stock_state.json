@@ -1493,7 +1493,11 @@
       "youtube_id": "NBpOnRfEMz4",
       "destinations": {
         "youtube": "NBpOnRfEMz4",
-        "facebook": "1794319248298876"
+        "facebook": "1794319248298876",
+        "instagram": {
+          "id": "18448414294180768",
+          "url": "https://www.instagram.com/reel/DgxUwyJuQT8/"
+        }
       },
       "published_at": "2026-12-10T14:03:16.574370+00:00"
     }
