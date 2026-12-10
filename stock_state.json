@@ -1473,7 +1473,11 @@
       "youtube_id": "vwSRNMwVk7k",
       "destinations": {
         "youtube": "vwSRNMwVk7k",
-        "facebook": "1785601349792385"
+        "facebook": "1785601349792385",
+        "instagram": {
+          "id": "18079561781502086",
+          "url": "https://www.instagram.com/reel/DgwCWj8Buqh/"
+        }
       },
       "published_at": "2026-12-10T02:03:07.126613+00:00"
     }
