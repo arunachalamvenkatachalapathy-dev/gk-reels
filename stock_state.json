@@ -1553,7 +1553,11 @@
       "youtube_id": "DQziem7vl60",
       "destinations": {
         "youtube": "DQziem7vl60",
-        "facebook": "2688029821628906"
+        "facebook": "2688029821628906",
+        "instagram": {
+          "id": "18127682860905911",
+          "url": "https://www.instagram.com/reel/Dg1L82eBC3A/"
+        }
       },
       "published_at": "2026-12-12T02:03:11.655068+00:00"
     }
