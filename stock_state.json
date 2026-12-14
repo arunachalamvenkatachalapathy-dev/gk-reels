@@ -1653,7 +1653,11 @@
       "youtube_id": "-MHBBfykFqk",
       "destinations": {
         "youtube": "-MHBBfykFqk",
-        "facebook": "2416911912388256"
+        "facebook": "2416911912388256",
+        "instagram": {
+          "id": "18215846179367521",
+          "url": "https://www.instagram.com/reel/Dg7o29Utz6E/"
+        }
       },
       "published_at": "2026-12-14T14:11:12.594943+00:00"
     }
