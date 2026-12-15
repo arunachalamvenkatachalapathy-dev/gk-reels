@@ -1673,7 +1673,11 @@
       "youtube_id": "UERQ-1z3ULU",
       "destinations": {
         "youtube": "UERQ-1z3ULU",
-        "facebook": "1284363194080086"
+        "facebook": "1284363194080086",
+        "instagram": {
+          "id": "18109615163368195",
+          "url": "https://www.instagram.com/reel/Dg86ahFIMyY/"
+        }
       },
       "published_at": "2026-12-15T02:03:32.706116+00:00"
     }
