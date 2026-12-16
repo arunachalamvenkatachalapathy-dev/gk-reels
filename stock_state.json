@@ -1733,7 +1733,11 @@
       "youtube_id": "yfS9HdAecPM",
       "destinations": {
         "youtube": "yfS9HdAecPM",
-        "facebook": "1854054909176804"
+        "facebook": "1854054909176804",
+        "instagram": {
+          "id": "17979090171181031",
+          "url": "https://www.instagram.com/reel/DhAxxnkNGA4/"
+        }
       },
       "published_at": "2026-12-16T14:05:15.632908+00:00"
     }
