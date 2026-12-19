@@ -1833,7 +1833,11 @@
       "youtube_id": "DMS7GTev-_4",
       "destinations": {
         "youtube": "DMS7GTev-_4",
-        "facebook": "1606340314583971"
+        "facebook": "1606340314583971",
+        "instagram": {
+          "id": "18107695319455505",
+          "url": "https://www.instagram.com/reel/DhHNxeJhgck/"
+        }
       },
       "published_at": "2026-12-19T02:05:30.488211+00:00"
     }
