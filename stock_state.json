@@ -1853,7 +1853,11 @@
       "youtube_id": "zZK-l_SEZiE",
       "destinations": {
         "youtube": "zZK-l_SEZiE",
-        "facebook": "1636896781543409"
+        "facebook": "1636896781543409",
+        "instagram": {
+          "id": "17947023396402697",
+          "url": "https://www.instagram.com/reel/DhIf15hxe5B/"
+        }
       },
       "published_at": "2026-12-19T14:02:36.503965+00:00"
     }
