@@ -1893,7 +1893,11 @@
       "youtube_id": "tF-aUj0xw2Q",
       "destinations": {
         "youtube": "tF-aUj0xw2Q",
-        "facebook": "1502279628506834"
+        "facebook": "1502279628506834",
+        "instagram": {
+          "id": "18136356149492240",
+          "url": "https://www.instagram.com/reel/DhLEwmkBWct/"
+        }
       },
       "published_at": "2026-12-20T14:03:39.961082+00:00"
     }
