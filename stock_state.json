@@ -1913,7 +1913,11 @@
       "youtube_id": "Twv56b16nuQ",
       "destinations": {
         "youtube": "Twv56b16nuQ",
-        "facebook": "1187353010471730"
+        "facebook": "1187353010471730",
+        "instagram": {
+          "id": "18125123951471726",
+          "url": "https://www.instagram.com/reel/DhMXjN8Kvtz/"
+        }
       },
       "published_at": "2026-12-21T02:07:06.799607+00:00"
     }
