@@ -1933,7 +1933,11 @@
       "youtube_id": "70INHc-pk1U",
       "destinations": {
         "youtube": "70INHc-pk1U",
-        "facebook": "2399256110889262"
+        "facebook": "2399256110889262",
+        "instagram": {
+          "id": "18088855769346188",
+          "url": "https://www.instagram.com/reel/DhNp1ifT5Eb/"
+        }
       },
       "published_at": "2026-12-21T14:06:08.825396+00:00"
     }
