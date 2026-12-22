@@ -1973,7 +1973,11 @@
       "youtube_id": "fMQwnLlgJ5c",
       "destinations": {
         "youtube": "fMQwnLlgJ5c",
-        "facebook": "1834413311122392"
+        "facebook": "1834413311122392",
+        "instagram": {
+          "id": "18122451137080467",
+          "url": "https://www.instagram.com/reel/DhQOUkvh3x-/"
+        }
       },
       "published_at": "2026-12-22T14:03:08.675212+00:00"
     }
