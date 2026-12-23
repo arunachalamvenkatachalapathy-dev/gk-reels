@@ -1993,7 +1993,11 @@
       "youtube_id": "69JZh_QKDek",
       "destinations": {
         "youtube": "69JZh_QKDek",
-        "facebook": "1467667618864177"
+        "facebook": "1467667618864177",
+        "instagram": {
+          "id": "18127876609957589",
+          "url": "https://www.instagram.com/reel/DhRhAbQholk/"
+        }
       },
       "published_at": "2026-12-23T02:05:55.426525+00:00"
     }
