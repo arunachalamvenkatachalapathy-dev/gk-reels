@@ -2053,7 +2053,11 @@
       "youtube_id": "VW6wcDr_Fho",
       "destinations": {
         "youtube": "VW6wcDr_Fho",
-        "facebook": "1673875177567963"
+        "facebook": "1673875177567963",
+        "instagram": {
+          "id": "18654174244028651",
+          "url": "https://www.instagram.com/reel/DhVYWFRvm-7/"
+        }
       },
       "published_at": "2026-12-24T14:07:09.218239+00:00"
     }
