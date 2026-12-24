@@ -2033,7 +2033,11 @@
       "youtube_id": "vidZp9R807s",
       "destinations": {
         "youtube": "vidZp9R807s",
-        "facebook": "2565911003897985"
+        "facebook": "2565911003897985",
+        "instagram": {
+          "id": "17925731982461701",
+          "url": "https://www.instagram.com/reel/DhUFt2oTOwg/"
+        }
       },
       "published_at": "2026-12-24T02:05:13.050303+00:00"
     }
