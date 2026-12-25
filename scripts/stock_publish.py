@@ -32,6 +32,7 @@ AFFILIATE_DEFAULT_QUERY = 'ssc cgl books'
 AFFILIATE_DEFAULT_LABEL = 'SSC CGL GK/GS'
 AFFILIATE_DESC_HEAD = 'Books for this topic'
 AFFILIATE_DISCLOSURE = 'Affiliate link: I earn a small commission if you buy through it.'
+AFFILIATE_ASSOCIATE_LINE = 'As an Amazon Associate I earn from qualifying purchases.'
 AFFILIATE_COMMENT = 'Books for this question ({label}):\n{url}\nThis is an affiliate link, I earn a small commission.\nLinks are not clickable in Shorts comments, so copy or type it into your browser.\nComment "gk snippets" for the free guide.'
 AFFILIATE_TOPICS = (
     (("article", "constitution", "parliament", "president", "fundamental right", "amendment", "lok sabha", "rajya sabha", "supreme court", "governor"), "indian polity books", "Indian Polity"),
@@ -57,7 +58,7 @@ def affiliate_url(query):
 
 def affiliate_description(description, query, label):
     head = AFFILIATE_DESC_HEAD + " (" + label + "): " + affiliate_url(query)
-    return (description or "").rstrip() + "\n\n" + head + "\n" + AFFILIATE_DISCLOSURE
+    return (description or "").rstrip() + "\n\n" + head + "\n" + AFFILIATE_DISCLOSURE + "\n" + AFFILIATE_ASSOCIATE_LINE
 
 
 def affiliate_comment(label, query):
