@@ -2073,7 +2073,11 @@
       "youtube_id": "Fab-YYnUY9E",
       "destinations": {
         "youtube": "Fab-YYnUY9E",
-        "facebook": "2275769357148882"
+        "facebook": "2275769357148882",
+        "instagram": {
+          "id": "17955833871349667",
+          "url": "https://www.instagram.com/reel/DhWqwl4JpeH/"
+        }
       },
       "published_at": "2026-12-25T02:07:03.415762+00:00"
     }
