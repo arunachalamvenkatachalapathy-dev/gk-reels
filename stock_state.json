@@ -2139,7 +2139,11 @@
       "youtube_id": "UH_psbnVebQ",
       "destinations": {
         "youtube": "UH_psbnVebQ",
-        "facebook": "4186111634852027"
+        "facebook": "4186111634852027",
+        "instagram": {
+          "id": "17921561913506700",
+          "url": "https://www.instagram.com/reel/DhahZvGgPrl/"
+        }
       },
       "published_at": "2026-12-26T14:02:29.612697+00:00",
       "affiliate_comment": {
