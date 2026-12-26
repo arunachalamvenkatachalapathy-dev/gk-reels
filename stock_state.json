@@ -2140,7 +2140,13 @@
       "destinations": {
         "youtube": "UH_psbnVebQ"
       },
-      "published_at": "2026-12-26T14:02:29.612697+00:00"
+      "published_at": "2026-12-26T14:02:29.612697+00:00",
+      "affiliate_comment": {
+        "status": "not_posted",
+        "missing_scope": "youtube.force-ssl",
+        "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">",
+        "text": "Books for this question (SSC CGL GK/GS):\nhttps://www.amazon.in/s?k=ssc+cgl+books&tag=beggy-21\nThis is an affiliate link, I earn a small commission.\nLinks are not clickable in Shorts comments, so copy or type it into your browser.\nComment \"gk snippets\" for the free guide."
+      }
     }
   },
   "published_ids": [
