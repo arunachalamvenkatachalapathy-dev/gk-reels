@@ -65,6 +65,28 @@ def _ensure_ffmpeg():
     return ffmpeg, ffprobe
 
 
+def frame_dimensions(video_path):
+    """(width, height) read from the file itself, not from the manifest."""
+    ffmpeg, ffprobe = _ensure_ffmpeg()
+    out = subprocess.check_output([ffprobe, "-v", "error", "-select_streams", "v:0",
+                                   "-show_entries", "stream=width,height",
+                                   "-of", "csv=p=0", str(video_path)]).decode().strip()
+    width, height = [int(x) for x in out.splitlines()[0].split(",")[:2]]
+    return width, height
+
+
+def require_reel_aspect(video_path):
+    """Refuse anything that is not 9:16. A reel or Short that ships square is a defect."""
+    width, height = frame_dimensions(video_path)
+    if not width or not height:
+        raise ValueError("Could not read the frame size of " + str(video_path))
+    ratio = width / float(height)
+    if abs(ratio - 9.0 / 16.0) > 0.01:
+        raise ValueError("Refusing to publish: frame is %dx%d, aspect %.3f, not 9:16" % (width, height, ratio))
+    print("FRAME_ASPECT ok %dx%d (9:16)" % (width, height))
+    return width, height
+
+
 def burn_affiliate_link(video_path, url, seconds=OVERLAY_SECONDS):
     """Burn the tagged link into the last seconds of the frame; returns the new path."""
     ffmpeg, ffprobe = _ensure_ffmpeg()
@@ -501,13 +523,14 @@ def main():
     qid, v, payload = chosen
     video_path = work / v["file"]
     video_path.write_bytes(payload)
-    state["slots"][slot["key"]] = dict(slot, status="pending", question_id=qid, sha256=v["sha256"], run_id=os.getenv("GITHUB_RUN_ID"))
+    state["slots"][slot["key"]] = dict(slot, status="pending", frame="%dx%d" % (frame_width, frame_height), question_id=qid, sha256=v["sha256"], run_id=os.getenv("GITHUB_RUN_ID"))
     persist(sd, state, config, "Reserve exact EN stock asset before external upload")
     try:
         affiliate_query_used, affiliate_label_used = affiliate_pick(v.get("title", "") + " " + v.get("description", ""))
         v["description"] = affiliate_description(v["description"], affiliate_query_used, affiliate_label_used)
         if overlay_needed(slot["key"]):
             video_path = burn_affiliate_link(video_path, affiliate_url(affiliate_query_used))
+        frame_width, frame_height = require_reel_aspect(video_path)
         receipt = upload_short(str(video_path), v["title"], v["description"], tags=v.get("tags"), privacy="public")
     except Exception:
         state["slots"][slot["key"]]["status"] = "ambiguous"
