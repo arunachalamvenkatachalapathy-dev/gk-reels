@@ -5,6 +5,8 @@ Publishes the next cleared video straight from the owner's private Drive stock
 per due IST slot, with each video's own SEO from its ZIP manifest. Fails
 loudly; reserves durable state before any external upload.
 """
+import textwrap
+import shutil
 import hashlib
 import json
 import os
@@ -22,6 +24,69 @@ IST = timezone(timedelta(hours=5, minutes=30))
 ZIP_NAME = re.compile(r"^GK_EN_private_([A-Z]\d+)_\d+\.zip$")
 QID = re.compile(r"^q(\d{4})$")
 DRIVE_SCOPE = ["https://www.googleapis.com/auth/drive.readonly"]
+
+# On-screen link (owner rule 2026-12-26): the tagged Amazon URL is burned into
+# the last seconds of the frame, because YouTube never makes a Shorts comment or
+# description link clickable. Starts with the 26 Dec evening pair; earlier
+# renders are left alone.
+OVERLAY_FROM_DATE = "2026-12-26"
+OVERLAY_FROM_SLOT_NAME = "afternoon"
+OVERLAY_SECONDS = 4.0
+OVERLAY_WRAP = 26
+OVERLAY_FONTS = (
+    "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+    "/usr/share/fonts/dejavu/DejaVuSans-Bold.ttf",
+)
+
+
+OVERLAY_SLOT_ORDER = {"morning": 0, "afternoon": 1}
+
+
+def overlay_needed(slot_key):
+    """True from the 26 Dec evening slot onward; the 26 Dec morning render is untouched."""
+    date, _, slot_name = (slot_key or "").partition(":")
+    if len(date) != 10 or date[4] != "-" or date[7] != "-":
+        return False
+    if date != OVERLAY_FROM_DATE:
+        return date > OVERLAY_FROM_DATE
+    return OVERLAY_SLOT_ORDER.get(slot_name, 9) >= OVERLAY_SLOT_ORDER[OVERLAY_FROM_SLOT_NAME]
+
+
+def _ensure_ffmpeg():
+    ffmpeg, ffprobe = shutil.which("ffmpeg"), shutil.which("ffprobe")
+    if ffmpeg and ffprobe:
+        return ffmpeg, ffprobe
+    print("ffmpeg not on this runner; installing it")
+    subprocess.run(["sudo", "apt-get", "update", "-qq"], check=False)
+    subprocess.run(["sudo", "apt-get", "install", "-y", "-qq", "ffmpeg"], check=False)
+    ffmpeg, ffprobe = shutil.which("ffmpeg"), shutil.which("ffprobe")
+    if not (ffmpeg and ffprobe):
+        raise RuntimeError("ffmpeg and ffprobe are unavailable; refusing to publish without the on-screen affiliate link")
+    return ffmpeg, ffprobe
+
+
+def burn_affiliate_link(video_path, url, seconds=OVERLAY_SECONDS):
+    """Burn the tagged link into the last seconds of the frame; returns the new path."""
+    ffmpeg, ffprobe = _ensure_ffmpeg()
+    video_path = Path(video_path)
+    out = video_path.with_name(video_path.stem + "-affiliate.mp4")
+    duration = float(subprocess.check_output([ffprobe, "-v", "error", "-show_entries", "format=duration",
+                                              "-of", "default=nw=1:nk=1", str(video_path)]).decode().strip())
+    start = max(0.0, duration - seconds)
+    text_file = video_path.with_name("affiliate-overlay.txt")
+    text_file.write_text("\n".join(textwrap.wrap(url, OVERLAY_WRAP)) + "\n")
+    font = next((f for f in OVERLAY_FONTS if Path(f).is_file()), None)
+    options = ([("fontfile=" + font)] if font else []) + [
+        "textfile=" + str(text_file), "fontsize=40", "fontcolor=white", "line_spacing=12",
+        "box=1", "boxcolor=black@0.65", "boxborderw=16", "x=(w-text_w)/2", "y=110",
+        "enable='between(t,%.2f,%.2f)'" % (start, duration),
+    ]
+    subprocess.run([ffmpeg, "-y", "-loglevel", "error", "-i", str(video_path), "-vf", "drawtext=" + ":".join(options),
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+                    "-c:a", "copy", "-movflags", "+faststart", str(out)], check=True)
+    print("AFFILIATE_OVERLAY burned %.1fs-%0.1fs into %s" % (start, duration, out.name))
+    return out
+
 
 # Affiliate links (owner rule 2026-12-25): a tagged Amazon search for the
 # video's topic goes in the first comment and in the description. beggy-21 is
@@ -435,6 +500,8 @@ def main():
     try:
         affiliate_query_used, affiliate_label_used = affiliate_pick(v.get("title", "") + " " + v.get("description", ""))
         v["description"] = affiliate_description(v["description"], affiliate_query_used, affiliate_label_used)
+        if overlay_needed(slot["key"]):
+            video_path = burn_affiliate_link(video_path, affiliate_url(affiliate_query_used))
         receipt = upload_short(str(video_path), v["title"], v["description"], tags=v.get("tags"), privacy="public")
     except Exception:
         state["slots"][slot["key"]]["status"] = "ambiguous"
