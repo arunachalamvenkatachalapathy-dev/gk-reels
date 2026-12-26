@@ -73,15 +73,21 @@ def burn_affiliate_link(video_path, url, seconds=OVERLAY_SECONDS):
     duration = float(subprocess.check_output([ffprobe, "-v", "error", "-show_entries", "format=duration",
                                               "-of", "default=nw=1:nk=1", str(video_path)]).decode().strip())
     start = max(0.0, duration - seconds)
-    text_file = video_path.with_name("affiliate-overlay.txt")
-    text_file.write_text("\n".join(textwrap.wrap(url, OVERLAY_WRAP)) + "\n")
     font = next((f for f in OVERLAY_FONTS if Path(f).is_file()), None)
-    options = ([("fontfile=" + font)] if font else []) + [
-        "textfile=" + str(text_file), "fontsize=40", "fontcolor=white", "line_spacing=12",
-        "box=1", "boxcolor=black@0.65", "boxborderw=16", "x=(w-text_w)/2", "y=110",
-        "enable='between(t,%.2f,%.2f)'" % (start, duration),
-    ]
-    subprocess.run([ffmpeg, "-y", "-loglevel", "error", "-i", str(video_path), "-vf", "drawtext=" + ":".join(options),
+    # One drawtext per line, each from a file with no newline at all: a newline in
+    # the text file is what put a missing-glyph box on the first live renders.
+    filters = []
+    for index, line in enumerate(textwrap.wrap(url, OVERLAY_WRAP) or [url]):
+        line_file = video_path.with_name("affiliate-overlay-%d.txt" % index)
+        line_file.write_text(line)
+        options = ([("fontfile=" + font)] if font else []) + [
+            "textfile=" + str(line_file), "fontsize=40", "fontcolor=white",
+            "box=1", "boxcolor=black@0.65", "boxborderw=14",
+            "x=(w-text_w)/2", "y=%d" % (110 + index * 52),
+            "enable='between(t,%.2f,%.2f)'" % (start, duration),
+        ]
+        filters.append("drawtext=" + ":".join(options))
+    subprocess.run([ffmpeg, "-y", "-loglevel", "error", "-i", str(video_path), "-vf", ",".join(filters),
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
                     "-c:a", "copy", "-movflags", "+faststart", str(out)], check=True)
     print("AFFILIATE_OVERLAY burned %.1fs-%0.1fs into %s" % (start, duration, out.name))
