@@ -523,6 +523,7 @@ def main():
     qid, v, payload = chosen
     video_path = work / v["file"]
     video_path.write_bytes(payload)
+    frame_width, frame_height = require_reel_aspect(video_path)
     state["slots"][slot["key"]] = dict(slot, status="pending", frame="%dx%d" % (frame_width, frame_height), question_id=qid, sha256=v["sha256"], run_id=os.getenv("GITHUB_RUN_ID"))
     persist(sd, state, config, "Reserve exact EN stock asset before external upload")
     try:
@@ -530,7 +531,6 @@ def main():
         v["description"] = affiliate_description(v["description"], affiliate_query_used, affiliate_label_used)
         if overlay_needed(slot["key"]):
             video_path = burn_affiliate_link(video_path, affiliate_url(affiliate_query_used))
-        frame_width, frame_height = require_reel_aspect(video_path)
         receipt = upload_short(str(video_path), v["title"], v["description"], tags=v.get("tags"), privacy="public")
     except Exception:
         state["slots"][slot["key"]]["status"] = "ambiguous"
