@@ -2220,7 +2220,11 @@
       "youtube_id": "jtzwAH28R-c",
       "destinations": {
         "youtube": "jtzwAH28R-c",
-        "facebook": "2258850645012311"
+        "facebook": "2258850645012311",
+        "instagram": {
+          "id": "18121665599618479",
+          "url": "https://www.instagram.com/reel/DheZAnDzyPX/"
+        }
       },
       "published_at": "2026-12-28T02:06:01.466480+00:00",
       "affiliate_comment": {
