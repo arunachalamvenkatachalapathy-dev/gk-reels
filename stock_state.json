@@ -2409,7 +2409,11 @@
       "youtube_id": "BL5WWjvlUSM",
       "destinations": {
         "youtube": "BL5WWjvlUSM",
-        "facebook": "1623475276215782"
+        "facebook": "1623475276215782",
+        "instagram": {
+          "id": "18007358367032521",
+          "url": "https://www.instagram.com/reel/DhnZwFhsPBH/"
+        }
       },
       "published_at": "2026-12-31T14:05:40.109199+00:00",
       "affiliate_comment": {
