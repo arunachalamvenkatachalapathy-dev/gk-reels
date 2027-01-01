@@ -267,7 +267,9 @@ def recent_titles(youtube, scan):
         raise RuntimeError("OAuth identity mismatch while reading uploads playlist")
     uploads = channels[0]["contentDetails"]["relatedPlaylists"]["uploads"]
     titles, token = set(), None
-    while len(titles) < scan:
+    # Scan the whole uploads playlist. A fixed window silently forgets old
+    # uploads once the channel outgrows it, which lets a duplicate through.
+    while True:
         resp = execute_read_with_retry(youtube.playlistItems().list(part="snippet", playlistId=uploads, maxResults=50, pageToken=token))
         for item in resp.get("items", []):
             titles.add(item["snippet"].get("title", ""))
@@ -426,6 +428,9 @@ def main():
     if [c.get("id") for c in items] != [config["channel_id"]]:
         raise RuntimeError("OAuth identity mismatch: refusing to publish to a non-English channel")
     known_titles = recent_titles(youtube, int(config.get("recent_upload_scan", 200)))
+    known_titles |= set(state.get("known_titles", []))
+    state["known_titles"] = sorted(known_titles)
+    duplicate_blocked = {s.get("question_id") for s in state.get("skipped_external", []) if s.get("reason") == "title already on channel"}
 
     published = set(state.get("published_ids", []))
     published.update(x.get("question_id") for x in state.get("slots", {}).values() if x.get("status") in ("pending", "ambiguous", "published"))
@@ -451,6 +456,10 @@ def main():
                     continue
                 if v["title"] in known_titles:
                     state.setdefault("skipped_external", []).append({"question_id": qid, "reason": "title already on channel", "at": now.isoformat()})
+                    continue
+                if qid in duplicate_blocked:
+                    state.setdefault("duplicate_gate_review", []).append({"question_id": qid, "title": v["title"], "at": now.isoformat(), "note": "previously blocked as duplicate, now matches nothing; held for review"})
+                    print(f"DUPLICATE_GATE_REVIEW {qid}: a duplicate block that had held now clears; holding for review instead of publishing")
                     continue
                 payload = zf.read(v["file"])
                 if hashlib.sha256(payload).hexdigest() != v["sha256"]:
@@ -481,6 +490,8 @@ def main():
     destinations = {"youtube": receipt}
     state["slots"][slot["key"]].update(status="published", youtube_id=receipt, destinations=destinations, published_at=datetime.now(timezone.utc).isoformat())
     state.setdefault("published_ids", []).append(qid)
+    if v["title"] not in state.setdefault("known_titles", []):
+        state["known_titles"].append(v["title"])
     persist(sd, state, config, "Record confirmed EN stock YouTube receipt")
     state["slots"][slot["key"]]["affiliate_comment"] = post_affiliate_comment(youtube, receipt, affiliate_comment(affiliate_label_used, affiliate_query_used))
     persist(sd, state, config, "Record EN stock affiliate comment status")
