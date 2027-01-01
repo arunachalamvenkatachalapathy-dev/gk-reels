@@ -2449,6 +2449,17 @@
         "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">",
         "text": "Books for this question (Indian Geography):\nhttps://www.amazon.in/s?k=indian+geography+books&tag=beggy-21\nThis is an affiliate link, I earn a small commission.\nLinks are not clickable in Shorts comments, so copy or type it into your browser.\nComment \"gk snippets\" for the free guide."
       }
+    },
+    "2027-01-01:afternoon": {
+      "key": "2027-01-01:afternoon",
+      "slot": "afternoon",
+      "opens_at": "2027-01-01T19:30:00+05:30",
+      "drift_seconds": 130,
+      "status": "pending",
+      "frame": "1080x1920",
+      "question_id": "q1076",
+      "sha256": "907ebe7c8a28b8bde2d7a05085259a1187c57544bed989a309428488d14d9ba5",
+      "run_id": "53148807218"
     }
   },
   "published_ids": [
@@ -4861,6 +4872,18 @@
       "run_id": "53120355528",
       "event": "schedule",
       "slot": null,
+      "mode": "scheduled"
+    },
+    {
+      "at": "2027-01-01T14:02:09.695208+00:00",
+      "run_id": "53148807218",
+      "event": "workflow_dispatch",
+      "slot": {
+        "key": "2027-01-01:afternoon",
+        "slot": "afternoon",
+        "opens_at": "2027-01-01T19:30:00+05:30",
+        "drift_seconds": 130
+      },
       "mode": "scheduled"
     }
   ],
@@ -49924,6 +49947,720 @@
       "question_id": "q1214",
       "reason": "title already on channel",
       "at": "2026-12-31T14:04:54.269477+00:00"
+    },
+    {
+      "question_id": "q1258",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1257",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1256",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1266",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1265",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1264",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1263",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1261",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1267",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1268",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1247",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1248",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1250",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1252",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1253",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1254",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1255",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1298",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1302",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1277",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1278",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1279",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1281",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1246",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1244",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1242",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1243",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1249",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1276",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1284",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1285",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1286",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1287",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1289",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1291",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1292",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1301",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1283",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1288",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1290",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1297",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1299",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1300",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1275",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1272",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1269",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1251",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1245",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1241",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1240",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1239",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1237",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1236",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1235",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1234",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1233",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1274",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1273",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1270",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1238",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1232",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1231",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1230",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1229",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1228",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1227",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1226",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1225",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1224",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1223",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1222",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1221",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1220",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1219",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1216",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
+    },
+    {
+      "question_id": "q1214",
+      "reason": "title already on channel",
+      "at": "2027-01-01T14:02:09.695208+00:00"
     }
+  ],
+  "known_titles": [
+    "90% Fail This General Knowledge Question! 🎯 • Day 05 #Shorts",
+    "90% Fail This Medieval Indian History Question! 🎯 • Day 05 #Shorts",
+    "99% FAIL THIS SIMPLE QUIZ! 🧠 Can You Solve It? #Shorts",
+    "A carbon credit represents one tonne of what? #Shorts",
+    "Abid Hussain Committee: Small Scale Industry Reform #Shorts",
+    "After fertilisation, an ovule in a flower develops into what? #Shorts",
+    "Alexander fought which Indian king at the Battle of the Hydaspes? #Shorts",
+    "Ammonium Chloride | Important Exam GK Quiz #Shorts",
+    "Amritsar was founded by which Sikh Guru? #Shorts",
+    "An EEG test records the electrical activity of which organ? #Shorts",
+    "An ordinary power transformer is designed for which current? #Shorts",
+    "Article 21 protects which right? #Shorts",
+    "Avogadro’s number is about how much? #Shorts",
+    "Bade Ghulam Ali Khan belonged to which gharana? #Shorts",
+    "Baisakhi is mainly a harvest festival of which state? #Shorts",
+    "Bamboo Mission Quiz 🌱 Only 1% Know This Ministry! #Shorts",
+    "Bharat Stage norms regulate which type of pollution? #Shorts",
+    "Bharatanatyam is a classical dance of which state? #Shorts",
+    "Bhimsen Joshi belonged to which gharana? #Shorts",
+    "Biogas Secrets Revealed! 🌍💡 #Shorts",
+    "Birju Maharaj belonged to which Kathak gharana? #Shorts",
+    "By which process do bacteria usually reproduce? #Shorts",
+    "China's Antarctic Research Station: Taishan #Shorts",
+    "Corals belong to which animal phylum? #Shorts",
+    "Dadasaheb Phalke Award Explained | UPSC & SSC GK #Shorts",
+    "Day 01 | 100 Days of GK Snippets 🎯 Daily Quiz #Shorts",
+    "Day 02 | 100 Days of GK Snippets 🎯 Daily Quiz #Shorts",
+    "Dibru-Saikhowa National Park is in which state? #Shorts",
+    "Energy Chain Challenge! ⚡ #ScienceQuiz #Shorts",
+    "First Indian musician to win the Ramon Magsaysay Award? #Shorts",
+    "Fixed gas, constant temperature: which pressure-volume law? #Shorts",
+    "GK Quiz: What does CITES regulate? 🌍 #Shorts",
+    "Galvanisation coats iron with which metal? #Shorts",
+    "Glycogen is the storage form of which nutrient in the body? #Shorts",
+    "Gol Gumbaz, famous for its huge dome, is in which Karnataka city? #Shorts",
+    "Gotipua is a traditional dance form of which state? #Shorts",
+    "He was the first sovereign real ruler of the? 99% Fail! ❌ #Shorts",
+    "Hepatitis A is an infection of which organ? #Shorts",
+    "How many players are on the field for one cricket team? #Shorts",
+    "How often are the Commonwealth Games held? #Shorts",
+    "Hydrogen Bomb Secret Revealed! 💥 #ScienceQuiz #Shorts",
+    "In a butterfly's life cycle, what stage follows the larva? #Shorts",
+    "In the superconducting state, what is a conductor’s resistance? #Shorts",
+    "In which Indian state is most of the Thar Desert? #Shorts",
+    "In which body fluid is the enzyme salivary amylase found? #Shorts",
+    "In which city is the Elephant Festival held on the day of Holi? #Shorts",
+    "In which country is Mount Fuji? #Shorts",
+    "In which state is Chilika Lake? #Shorts",
+    "In which year did the Dandi Salt March take place? #Shorts",
+    "In which year did the Indian Premier League begin? #Shorts",
+    "In which year was the Jallianwala Bagh massacre? #Shorts",
+    "In which year was the Lokpal and Lokayuktas Act passed? #Shorts",
+    "In which year was the NHRC established? #Shorts",
+    "In which year was the NSD set up? #Shorts",
+    "In which year was the National Green Tribunal established? #Shorts",
+    "In which year was the Sahitya Akademi opened? #Shorts",
+    "In which year was the first Lok Sabha constituted? #Shorts",
+    "Indian companies have | GK Questions and Answers #Shorts",
+    "Jallikattu is a traditional bull-taming event of which state? #Shorts",
+    "Kalbelia Dance State? 🤔 #Shorts #GKQuiz",
+    "Karl Landsteiner is known for discovering what? #Shorts",
+    "Karla Caves, ancient Buddhist rock-cut caves, are in which state? #Shorts",
+    "Kathak is a classical dance form mainly from which region? #Shorts",
+    "Kathakali is a classical dance-drama of which state? #Shorts",
+    "Kelucharan Mohapatra revived which classical dance? #Shorts",
+    "Keoladeo National Park, a bird sanctuary, is in which state? #Shorts",
+    "Kishori Amonkar belonged to which gharana? #Shorts",
+    "Kuchipudi is a classical dance of which state? #Shorts",
+    "LASER works on which process? #Shorts",
+    "Lingaraja Temple, a major Shiva temple, is in which city? #Shorts",
+    "MGNREGA: yearly workdays per rural household? #Shorts",
+    "Madhubani painting is a traditional art of which state? #Shorts",
+    "Manipuri is a classical dance of which state? #Shorts",
+    "Minamata Convention targets which metal? #Shorts",
+    "Nagarhole National Park is in which state? #Shorts",
+    "Napier Museum is located in which Kerala city? #Shorts",
+    "National Income Quiz | Test Your GK Score #Shorts",
+    "Nuclear Reactor | General Knowledge GK Questions #Shorts",
+    "Odissi is a classical dance of which state? #Shorts",
+    "On which date is International Tiger Day observed? #Shorts",
+    "On which river is London located? #Shorts",
+    "On which river is Paris located? #Shorts",
+    "Optical fibres work on which principle? #Shorts",
+    "PPF's 15 years count from the end of which year? #Shorts",
+    "Pandit Jasraj belonged to which gharana? #Shorts",
+    "Pongal is a harvest festival mainly of which state? #Shorts",
+    "Presidential Power Play! 🤯 Can You Answer This? #Shorts",
+    "Qutb Minar Quiz: When Did It Join World Heritage? 🏛️ #Shorts",
+    "Radium comes from THIS mineral! 🤯 #Shorts",
+    "Ramman Ritual Theatre State? 🤔 #Shorts",
+    "Red Fort Quiz: Test Your GK #Shorts",
+    "Rust is mainly which oxide? #Shorts",
+    "Sabarimala, a major pilgrimage centre, is in which state? #Shorts",
+    "Sankirtana Quiz!",
+    "Sariska Tiger Reserve is in which state? #Shorts",
+    "Sattriya is a classical dance of which state? #Shorts",
+    "Sericulture is the farming of which product? #Shorts",
+    "Short-sightedness is medically called what? #Shorts",
+    "Sonal Mansingh is a guru of which two dances? #Shorts",
+    "Supply-Side Economics | GK Questions and Answers #Shorts",
+    "Tansen was one of the Navaratnas in whose court? #Shorts",
+    "Temple Trivia Challenge! 🏛️ #Shorts",
+    "Temple Trivia! ⚡ Guess the Year This Wonder Joined UNESCO #Shorts",
+    "Test Your Memory! ⚡ Medieval Indian History Quiz • Day 04 #Shorts",
+    "Tetanus is caused by a toxin from which type of organism? #Shorts",
+    "Thanjavur painting is a classical art form from which Tamil Nadu town? #Shorts",
+    "Thatheras Craft Belongs To? 🔥 #Shorts #GKQuiz",
+    "The 61st Amendment lowered the voting age from 21 to what? #Shorts",
+    "The Adam's apple is formed by which cartilage? #Shorts",
+    "The Central Vigilance Commission deals mainly with what? #Shorts",
+    "The Council of Ministers is collectively responsible to which body? #Shorts",
+    "The First Five-Year Plan of India was based on which model? #Shorts",
+    "The Haber process produces which compound? #Shorts",
+    "The Hangul or Kashmir stag is found in which national park? #Shorts",
+    "The Hornbill Festival is celebrated in which Indian state? #Shorts",
+    "The Moidams are burials of which dynasty? #Shorts",
+    "The Mughal Mansabdari System? Only 1% Know This! 🤯 #Shorts",
+    "The Sangai Festival is organised by which state? #Shorts",
+    "The Tenth Schedule of the Constitution deals with what? #Shorts",
+    "The Truth About Rings Of Saturn | GK Facts #Shorts",
+    "The Wangala festival is celebrated by which tribe of Meghalaya? #Shorts",
+    "Tyagaraja belongs to the Trinity of which music? #Shorts",
+    "UNESCO Quiz Fail? 🤔 #Shorts #GKChallenge",
+    "UNESCO Yoga Year? 🤯 #Shorts",
+    "Ultrasound has frequency above how much? #Shorts",
+    "Union ministries | GK Questions and Answers #Shorts",
+    "Valmiki National Park is in which state? #Shorts",
+    "What Does Dolby B or C Mean? 🤔 #Shorts",
+    "What did the 1935 Act give the provinces? #Shorts",
+    "What is formed when a male and a female gamete fuse? #Shorts",
+    "What is the SI unit of energy? #Shorts",
+    "What is the basic unit of biological classification? #Shorts",
+    "What is the botanical name of the banyan tree? #Shorts",
+    "What is the chemical name of baking soda? #Shorts",
+    "What is the highest mountain above sea level? #Shorts",
+    "What is the innermost sanctum of a Hindu temple called? #Shorts",
+    "What is the liquid part of human blood called? #Shorts",
+    "What is the nutrient enrichment and ageing of a lake called? #Shorts",
+    "What is the pH of pure water at room temperature? #Shorts",
+    "What is the scientific name of common wheat? #Shorts",
+    "What is the scientific name of the Indian peafowl? #Shorts",
+    "What is the scientific name of the Touch-Me-Not plant? #Shorts",
+    "What is the scientific name of the garden pea? #Shorts",
+    "What is the scientific name of the mango? #Shorts",
+    "What was the main aim of the Chipko movement? #Shorts",
+    "When Did Garba Join UNESCO? 🕺🎉 #Shorts",
+    "When Did Rajasthan's Hill Forts Join UNESCO? 🤔 #Shorts",
+    "When did India's liberalisation begin? #Shorts",
+    "When did Ravi Shankar receive the Bharat Ratna? #Shorts",
+    "When did Vedic chanting join UNESCO? 🤔 #Shorts",
+    "When is World Environment Day observed? #Shorts",
+    "When was LIC founded? #Shorts",
+    "When was the Animal Welfare Board set up? #Shorts",
+    "When was the Constitution of India adopted? #Shorts",
+    "When was the IPCC set up? #Shorts",
+    "When were 14 banks nationalised? #Shorts",
+    "When were Fundamental Duties added? #Shorts",
+    "Where do asteroids REALLY orbit? 🌌 #Shorts #SpaceQuiz",
+    "Where in Rajasthan is the famous annual camel fair held? #Shorts",
+    "Where is the Great Barrier Reef located? #Shorts",
+    "Where is the IMF headquartered? #Shorts",
+    "Where was the UNFCCC adopted in 1992? #Shorts",
+    "Which Amendment inserted Article 21A on the right to education? #Shorts",
+    "Which Article provides for the Election Commission of India? #Shorts",
+    "Which Article provides for the Finance Commission? #Shorts",
+    "Which Delhi Sultanate dynasty did Iltutmish belong to? #Shorts",
+    "Which Five Year Plan was Canceled? 🤔 #Shorts",
+    "Which Haryana site is the largest Indus Valley Civilisation site in India? #Shorts",
+    "Which Hindustani vocalist received the Bharat Ratna in 2008? #Shorts",
+    "Which Indian became the first Grandmaster of chess in 1988? #Shorts",
+    "Which Indian boxer won an Olympic bronze in 2012? #Shorts",
+    "Which Indian shuttler won Olympic silver in 2016? #Shorts",
+    "Which Indian tennis player won an Olympic bronze in 1996? #Shorts",
+    "Which Madhya Pradesh city hosts a Kumbh Mela on the Shipra river? #Shorts",
+    "Which Mahajanapada had Rajgriha as its early capital? #Shorts",
+    "Which Mughal emperor built the Taj Mahal? #Shorts",
+    "Which Mughal emperor was the husband of Nur Jahan? #Shorts",
+    "Which Rajput ruler built the Jantar Mantar observatories? #Shorts",
+    "Which Sultan built many canals and founded Firozabad? #Shorts",
+    "Which UN body publishes the Human Development Index? #Shorts",
+    "Which acid is present in vinegar? #Shorts",
+    "Which animal phylum includes only marine animals such as starfish? #Shorts",
+    "Which author created the fictional town of Malgudi? #Shorts",
+    "Which bacterium helps convert milk into curd? #Shorts",
+    "Which branch of biology studies animal behaviour? #Shorts",
+    "Which collection of poems won Tagore the Nobel Prize? #Shorts",
+    "Which colour does blue litmus paper turn in an acid? #Shorts",
+    "Which connective tissue joins two bones together? #Shorts",
+    "Which dance academy did Rukmini Devi Arundale found? #Shorts",
+    "Which dynasty built the Kandariya Mahadeva Temple at Khajuraho? #Shorts",
+    "Which filmmaker made Pather Panchali? #Shorts",
+    "Which form of carbon conducts electricity? #Shorts",
+    "Which gas do plants take in for photosynthesis? #Shorts",
+    "Which gas forms the main part of biogas? #Shorts",
+    "Which group of plants bears naked seeds? #Shorts",
+    "Which group of plants bears seeds enclosed inside fruits? #Shorts",
+    "Which hormone is known as the hunger hormone? #Shorts",
+    "Which instrument did Shivkumar Sharma play? #Shorts",
+    "Which instrument did Vilayat Khan play? #Shorts",
+    "Which instrument does Amjad Ali Khan play? #Shorts",
+    "Which instrument is Bismillah Khan famous for? #Shorts",
+    "Which instrument is Hariprasad Chaurasia famous for? #Shorts",
+    "Which instrument is Zakir Hussain famous for? #Shorts",
+    "Which is India's central bank? #Shorts",
+    "Which is India's first biosphere reserve? #Shorts",
+    "Which is India’s largest state by area? #Shorts",
+    "Which is the deepest known part of the oceans? #Shorts",
+    "Which is the largest inland salt lake in India? #Shorts",
+    "Which is the most populous Indian state? #Shorts",
+    "Which is the world’s largest tropical rainforest? #Shorts",
+    "Which is the world’s smallest country by area? #Shorts",
+    "Which is traditionally considered the longest river? #Shorts",
+    "Which league popularised kabaddi on TV in India from 2014? #Shorts",
+    "Which metal is widely used in electrical wires for its high conductivity? #Shorts",
+    "Which mountain range runs along India’s west coast? #Shorts",
+    "Which musician was among the Navaratnas of Akbar’s court? #Shorts",
+    "Which novel contains the song Vande Mataram? #Shorts",
+    "Which of Newton's laws is also called the law of inertia? #Shorts",
+    "Which of these subjects is in the Concurrent List? #Shorts",
+    "Which ore is the main source of aluminium? #Shorts",
+    "Which organ produces bile? #Shorts",
+    "Which plant group lacks a true vascular system? #Shorts",
+    "Which playback singer received the Bharat Ratna in 2001? #Shorts",
+    "Which poet-musician is traditionally credited with inventing the sitar? #Shorts",
+    "Which principle explains why objects float or sink? #Shorts",
+    "Which report popularised sustainable development? #Shorts",
+    "Which river is called the Dakshin Ganga? #Shorts",
+    "Which river is called the Sorrow of Bihar? #Shorts",
+    "Which river is known as the Tsangpo in Tibet? #Shorts",
+    "Which ruler defeated Humayun at the Battle of Chausa? #Shorts",
+    "Which ruler of Magadha was a contemporary of Buddha and Mahavira? #Shorts",
+    "Which shehnai maestro received the Bharat Ratna in 2001? #Shorts",
+    "Which sitar maestro was Ravi Shankar? #Shorts",
+    "Which state is home to Kutiyattam? 🎭 #Shorts",
+    "Which tissue stores fat in the human body? #Shorts",
+    "Which tree is the source of the anticancer drug Taxol? #Shorts",
+    "Which vitamin is essential for blood clotting? #Shorts",
+    "Which was India’s first full-length feature film? #Shorts",
+    "Which was India’s first sound film (1931)? #Shorts",
+    "Which year brought the Wildlife Protection Act? #Shorts",
+    "Who appoints members of a State Public Service Commission? #Shorts",
+    "Who appoints the Chief Justice of India? #Shorts",
+    "Who constitutes the Finance Commission of India? #Shorts",
+    "Who designed the Indian rupee symbol? #Shorts",
+    "Who discovered X-rays? #Shorts",
+    "Who discovered radioactivity? #Shorts",
+    "Who discovered the atomic nucleus? #Shorts",
+    "Who discovered the electron? #Shorts",
+    "Who discovered the neutron? #Shorts",
+    "Who held the first Buddhist Council at Rajgriha as patron? #Shorts",
+    "Who is called the Pitamaha of Carnatic music? #Shorts",
+    "Who is called the father of modern taxonomy? #Shorts",
+    "Who is traditionally credited with the Arthashastra? #Shorts",
+    "Who moved the Objectives Resolution? #Shorts",
+    "Who presides over a joint sitting of Parliament? #Shorts",
+    "Who served two consecutive terms as President of India? #Shorts",
+    "Who was India's first woman governor? #Shorts",
+    "Who was called the Mallika-e-Ghazal? #Shorts",
+    "Who was the Assembly's temporary chairman? #Shorts",
+    "Who was the first Indian woman to win an Olympic medal? #Shorts",
+    "Who was the first chairman of the Sangeet Natak Akademi? #Shorts",
+    "Who was the first musician to receive the Bharat Ratna? #Shorts",
+    "Who was the first woman ruler of the Delhi Sultanate? #Shorts",
+    "Who wrote The Discovery of India? #Shorts",
+    "Who wrote the autobiography Wings of Fire? #Shorts",
+    "Who wrote the poem Madhushala? #Shorts",
+    "Why Do We See the Sun Early? ☀️ #Shorts",
+    "Within limits, which law links spring force and stretch? #Shorts",
+    "World Heritage Quiz! 🌍 #Shorts",
+    "World Heritage Quiz! 🏛️ #Shorts #GK",
+    "Zakir Hussain's father was which tabla legend? #Shorts",
+    "भारत छोड़ो आन्दोलन कांग्रेस ने कब शुरू किया था? #shorts",
+    "महात्मा गांधीजी के असहयोग | बार-बार पूछे जाने वाले प्रश्न #shorts",
+    "स्वराज मेरा जन्मसिद्ध अधिकार है किसका नारा था? #shorts",
+    "⏳ #Shorts",
+    "⚡ Can You Solve This GK Quiz? #Shorts",
+    "⚡ Chandigarh's UNESCO secret! #Shorts #GKQuiz",
+    "⚡ GK Quiz: Konark Sun Temple & UNESCO! #Shorts",
+    "⚡ GK Quiz: When Did Nalanda Join World Heritage? #Shorts",
+    "⚡ GK Quiz: When did Sanchi Stupa become a World Heritage Site? #Shorts",
+    "🇬🇧🤯 Brits in India BANNED from this right? #Shorts #GKQuiz",
+    "🇮🇳 First Indian Badminton World No. 1? #Shorts",
+    "🇮🇳 vs 🇬🇧 Parliament Secret? 90% Fail This GK Quiz! #Shorts",
+    "🌍 Biodiversity Hotspot Quiz! Can You Answer This? #Shorts",
+    "🌍 Earth Day Date Quiz! #Shorts | GK Trivia Challenge",
+    "🌍 First UN Environment Conference City? #Shorts",
+    "🌍 GK Quiz: Which Org Uses Safeguard Mechanisms? #Shorts",
+    "🌍 Guess Tirupur’s Global Export! | #Shorts Trivia Challenge 🧠",
+    "🌍 What’s This Toxic Food Chain Process Called? #Shorts",
+    "🌍 When Did Mahabodhi Temple Become a World Heritage Site? #Shorts",
+    "🌍 When is World Ozone Day? #Shorts | GK Quiz",
+    "🌍 Which Org Runs Earth Hour? #Shorts | GK Quiz",
+    "🌞 Solar Eclipse Explained in 5 Secs! #Shorts",
+    "🌧️ What Causes Acid Rain? 🧠 #Shorts",
+    "🌱 Green Revolution Secret? #Shorts #GKQuiz",
+    "🌳 Chipko Movement Quiz! Can You Answer? #Shorts",
+    "🌿 Where is India's Horticultural Research HQ? #Shorts",
+    "🎉 UNESCO GK Quiz: Kolkata's Durga Puja Year? #Shorts",
+    "🎯 Jaipur Heritage Quiz! Can You Answer This? #Shorts",
+    "🎯 Rajasthan Forts Quiz: Year They Became World Heritage? #Shorts",
+    "🐘 When Was Project Elephant Launched? #Shorts | GK Quiz",
+    "📉 India's Most Populous States Ranked! #Shorts",
+    "📍 Where is Rani ki Vav? Test Your GK! #Shorts",
+    "📚 GK Quiz: When did Victorian Gothic Ensembles join UNESCO? #Shorts",
+    "📜 GK Quiz: Can You Answer This History Question? #Shorts",
+    "📜 What is ‘Paper Gold’? 🤔 GK Quiz #Shorts",
+    "🔥 Does pH of Water Change When Heated? #Shorts",
+    "🔥 UNESCO Quiz: Can You Guess the Year? #Shorts #GKQuiz",
+    "🔥 UNESCO Quiz: When Did Santiniketan Make The List? #Shorts",
+    "🔥 What’s REALLY in your gas cylinder? #Shorts | GK Quiz",
+    "🔥 Which Plan Started India's Green Revolution? #Shorts",
+    "🚀 India’s Mars Mission Purpose? 90% FAIL! #Shorts",
+    "🚂 India's Mountain Railways: When Did It Join UNESCO? #Shorts",
+    "🚨 90% FAIL THIS GK QUIZ! 🤯 (National Saffron Mission) #Shorts",
+    "🚨 GK Quiz: Hoysalas World Heritage Site Year? #Shorts",
+    "🚨 GK Quiz: When Did Ahmedabad Join World Heritage List? #Shorts",
+    "🚨 Guess the PM in 5s! 🇰🇷 #Shorts",
+    "🚨 When Did Hampi Join UNESCO? 🏛️ #Shorts",
+    "🚨 Which City-River Pair is WRONG? 🌍 #Shorts",
+    "🚨 Which Congress Session is WRONG? UPSC Trivia Quiz! #Shorts",
+    "🚨 Which Industry Status is CORRECT? | GK Quiz Challenge #Shorts",
+    "🚩 When did CST join UNESCO? | GK Quiz #Shorts",
+    "🤔 GK Quiz: Bretton Woods Twins Explained! #Shorts",
+    "🤔 Mudiyettu belongs to which state? #Shorts | GK Quiz",
+    "🤔 UNESCO GK Quiz: Kumbh Mela Heritage Year? #Shorts",
+    "🤔 When did Jantar Mantar join UNESCO? #Shorts",
+    "🤔 Where are High Court Judges' salaries charged? | #Shorts",
+    "🤔 Which Committee Identified Creamy Layer? | GK Quiz #Shorts",
+    "🤔 Who chaired the Panchayati Raj Committee in 1977? #Shorts",
+    "🧠 Chhau Dance Quiz: Eastern India? 🤔 #Shorts",
+    "🧠 GK Quiz: Ramappa Temple’s UNESCO Year? #Shorts",
+    "🧠 GK Quiz: When Did Dholavira Join UNESCO? #Shorts"
   ]
 }
