@@ -2455,11 +2455,16 @@
       "slot": "afternoon",
       "opens_at": "2027-01-01T19:30:00+05:30",
       "drift_seconds": 130,
-      "status": "pending",
+      "status": "published",
       "frame": "1080x1920",
       "question_id": "q1076",
       "sha256": "907ebe7c8a28b8bde2d7a05085259a1187c57544bed989a309428488d14d9ba5",
-      "run_id": "53148807218"
+      "run_id": "53148807218",
+      "youtube_id": "pxuHm6doxSs",
+      "destinations": {
+        "youtube": "pxuHm6doxSs"
+      },
+      "published_at": "2027-01-01T14:02:54.606862+00:00"
     }
   },
   "published_ids": [
@@ -2580,7 +2585,8 @@
     "q1079",
     "q1078",
     "q1077",
-    "q1259"
+    "q1259",
+    "q1076"
   ],
   "checks": [
     {
@@ -50661,6 +50667,7 @@
     "🤔 Who chaired the Panchayati Raj Committee in 1977? #Shorts",
     "🧠 Chhau Dance Quiz: Eastern India? 🤔 #Shorts",
     "🧠 GK Quiz: Ramappa Temple’s UNESCO Year? #Shorts",
-    "🧠 GK Quiz: When Did Dholavira Join UNESCO? #Shorts"
+    "🧠 GK Quiz: When Did Dholavira Join UNESCO? #Shorts",
+    "Which Mughal emperor was known as Alamgir? #Shorts"
   ]
 }
