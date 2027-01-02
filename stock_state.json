@@ -2517,7 +2517,11 @@
       "youtube_id": "YzB0oC4Jg7E",
       "destinations": {
         "youtube": "YzB0oC4Jg7E",
-        "facebook": "1322199886785264"
+        "facebook": "1322199886785264",
+        "instagram": {
+          "id": "18120294017199003",
+          "url": "https://www.instagram.com/reel/DhskBpJO6mM/"
+        }
       },
       "published_at": "2027-01-02T14:11:48.450061+00:00",
       "affiliate_comment": {
