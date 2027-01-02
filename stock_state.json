@@ -2509,11 +2509,16 @@
       "slot": "afternoon",
       "opens_at": "2027-01-02T19:30:00+05:30",
       "drift_seconds": 303,
-      "status": "pending",
+      "status": "published",
       "frame": "1080x1920",
       "question_id": "q1074",
       "sha256": "f4d7da2b8b398678bc25539d7757b731c486d2968042fbd4647574f4b3f68ff3",
-      "run_id": "53307876443"
+      "run_id": "53307876443",
+      "youtube_id": "YzB0oC4Jg7E",
+      "destinations": {
+        "youtube": "YzB0oC4Jg7E"
+      },
+      "published_at": "2027-01-02T14:11:48.450061+00:00"
     }
   },
   "published_ids": [
@@ -2636,7 +2641,8 @@
     "q1077",
     "q1259",
     "q1076",
-    "q1075"
+    "q1075",
+    "q1074"
   ],
   "checks": [
     {
@@ -51517,6 +51523,7 @@
     "🤔 Who chaired the Panchayati Raj Committee in 1977? #Shorts",
     "🧠 Chhau Dance Quiz: Eastern India? 🤔 #Shorts",
     "🧠 GK Quiz: Ramappa Temple’s UNESCO Year? #Shorts",
-    "🧠 GK Quiz: When Did Dholavira Join UNESCO? #Shorts"
+    "🧠 GK Quiz: When Did Dholavira Join UNESCO? #Shorts",
+    "Which Chola king built the Brihadisvara Temple? #Shorts"
   ]
 }
