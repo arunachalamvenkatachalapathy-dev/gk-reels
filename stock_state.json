@@ -2490,7 +2490,11 @@
       "youtube_id": "WYAn-6II73Y",
       "destinations": {
         "youtube": "WYAn-6II73Y",
-        "facebook": "1726404622526254"
+        "facebook": "1726404622526254",
+        "instagram": {
+          "id": "17874988524658341",
+          "url": "https://www.instagram.com/reel/DhrRA2XC3c7/"
+        }
       },
       "published_at": "2027-01-02T02:05:41.927246+00:00",
       "affiliate_comment": {
